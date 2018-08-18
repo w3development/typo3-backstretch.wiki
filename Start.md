@@ -1,1 +1,2 @@
-Welcome to the typo3-backstretch wiki!
+# TYPO3 Backstretch Documentation
+
